@@ -1,6 +1,30 @@
-body{margin:0;font-family:Georgia,"Times New Roman",serif;background:#111;color:#eee;line-height:1.6}
-main{max-width:720px;margin:0 auto;padding:40px 22px}
-header{text-align:center}header img{width:160px}
-h1{font-weight:400;letter-spacing:.06em}h2{font-weight:400;color:#d4b26a;margin-top:2em}
-a{color:#d4b26a}footer{margin-top:3em;font-size:.9em;color:#999;text-align:center}
-nav a{margin:0 10px}
+:root{--gold:#d4b26a;--ink:#0e0e0e;--paper:#f6f1e7}
+*{box-sizing:border-box}
+body{margin:0;font-family:Jost,"Hind Siliguri",system-ui,sans-serif;font-weight:400;background:var(--ink);color:#eee;line-height:1.65}
+.bn{font-family:"Hind Siliguri",sans-serif}
+a{color:var(--gold)}
+.hero{position:relative;min-height:88vh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.32)}
+.hero-in{position:relative;padding:40px 22px;max-width:720px}
+.logo{width:min(420px,80vw)}
+.tag{letter-spacing:.32em;font-weight:200;color:var(--gold);margin:.4em 0 0}
+.sub{font-weight:200;letter-spacing:.1em;margin:.2em 0 1em}
+.btn{display:inline-block;border:1px solid var(--gold);color:var(--gold);padding:.6em 1.4em;text-decoration:none;letter-spacing:.12em;font-size:.9em}
+.btn:hover{background:var(--gold);color:var(--ink)}
+main{max-width:1000px;margin:0 auto;padding:20px 22px}
+section{padding:40px 0;border-bottom:1px solid #222}
+h1,h2{font-weight:200;letter-spacing:.08em}
+h2{color:var(--gold);font-size:1.8em;margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.grid img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+figure{margin:0}figcaption{padding:.5em 0;font-size:.95em;letter-spacing:.05em}
+.visit{text-align:center}
+.todo{background:#5a4a12;color:#fff;padding:0 .4em}
+.small{font-size:.85em;color:#999}
+.social{text-align:center}
+footer{text-align:center;padding:30px 22px;color:#999;font-size:.9em}
+footer nav a{margin:0 10px}
+@media(max-width:640px){.grid{grid-template-columns:repeat(2,1fr)}.grid.three{grid-template-columns:1fr 1fr 1fr}}
+/* legal pages */
+main h1{color:var(--gold)}
+main header{text-align:center}main header img{max-width:160px}
