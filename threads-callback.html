@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<title>Threads connected – TREVIA</title><link rel="stylesheet" href="style.css"></head>
+<body><main style="text-align:center">
+<h1>Threads</h1>
+<p id="msg">Finishing connection…</p>
+<p class="small">Copy this page's full address and give it to the TREVIA tool (<code>threads_publish.py auth "…"</code>).</p>
+<p class="small">এই পেজের পুরো ঠিকানাটা কপি করে TREVIA tool-এ দিন। তারপর পেজটা বন্ধ করে দিন।</p>
+<script>
+var q=new URLSearchParams(location.search);
+document.getElementById('msg').textContent = q.get('code') ? 'Threads অনুমতি পাওয়া গেছে ✓' : (q.get('error') ? 'Threads অনুমতি দেয়নি: ' + q.get('error') : 'কোনো code নেই।');
+</script>
+</main></body></html>
